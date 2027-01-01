@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mnemathica"
+version = "2.0.0a3"
+description = "Mnemathica AI — Deterministic knowledge and evidence reasoning for AI agents."
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+requires-python = ">=3.14"
+dependencies = []
+keywords = ["AI agents", "evidence", "knowledge representation", "reasoning", "MCP"]
+
+[project.optional-dependencies]
+mcp = ["mcp==2.3.0"]
+
+[project.urls]
+Repository = "https://github.com/fabiocampolim-design/mnemathica"
+Documentation = "https://github.com/fabiocampolim-design/mnemathica/tree/v2.0.0a3/docs"
+Issues = "https://github.com/fabiocampolim-design/mnemathica/issues"
+
+# Only the library and the skill travel in the wheel. Earlier research,
+# executables, test data and active agent configuration stay outside it.
+[tool.setuptools]
+packages = ["mnemathica"]
+include-package-data = false
+
+[tool.setuptools.package-data]
+mnemathica = ["skills/mnemathica/SKILL.md"]
