@@ -17,9 +17,9 @@ keywords = ["AI agents", "evidence", "knowledge representation", "reasoning", "M
 mcp = ["mcp==2.3.0"]
 
 [project.urls]
-Repository = "https://github.com/fabiocampolim-design/mnemathica"
-Documentation = "https://github.com/fabiocampolim-design/mnemathica/tree/v2.0.0a3/docs"
-Issues = "https://github.com/fabiocampolim-design/mnemathica/issues"
+Repository = "https://github.com/fabiocampolim-design/mnemathica-ai"
+Documentation = "https://github.com/fabiocampolim-design/mnemathica-ai/tree/v2.0.0a3/docs"
+Issues = "https://github.com/fabiocampolim-design/mnemathica-ai/issues"
 
 # Only the library and the skill travel in the wheel. Earlier research,
 # executables, test data and active agent configuration stay outside it.

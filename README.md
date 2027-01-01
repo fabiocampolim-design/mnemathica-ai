@@ -31,7 +31,7 @@ remain in history. An independent witness can still disagree.
 
 ## Try the Python 3.14 preview
 
-Download the wheel from the [2.0.0a3 release](https://github.com/fabiocampolim-design/mnemathica/releases/tag/v2.0.0a3).
+Download the wheel from the [2.0.0a3 release](https://github.com/fabiocampolim-design/mnemathica-ai/releases/tag/v2.0.0a3).
 In a fresh Python 3.14 environment, run this command from the download folder.
 
 ```sh

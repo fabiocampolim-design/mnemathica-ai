@@ -56,7 +56,7 @@ Both use isolated local processes with no agent configuration.
 
 ## Check a release download
 
-The [GitHub release](https://github.com/fabiocampolim-design/mnemathica/releases/tag/v2.0.0a3)
+The [GitHub release](https://github.com/fabiocampolim-design/mnemathica-ai/releases/tag/v2.0.0a3)
 includes a wheel, a source distribution, a standalone Agent Skill ZIP
 and `SHA256SUMS`. Download these four files into the same folder.
 On Linux, run `sha256sum --check SHA256SUMS` there. On macOS, use
